@@ -7988,7 +7988,7 @@ export const applications: Application[] = [
     "company": "Jerome Eliane Partnership Ltd",
     "role": "Head of Product Development",
     "channel": "LinkedIn Easy Apply",
-    "status": "No Response",
+    "status": "Rejected",
     "location": "Riyadh"
   },
   {
@@ -8062,6 +8062,46 @@ export const applications: Application[] = [
     "channel": "Direct Email",
     "status": "No Response",
     "location": ""
+  },
+  {
+    "date": "2026-11-17",
+    "company": "Qiddiya Investment Company",
+    "role": "Senior Manager - Digital Products Portfolio Management",
+    "channel": "Company Site/ATS (Workable)",
+    "status": "No Response",
+    "location": "Riyadh"
+  },
+  {
+    "date": "2026-11-17",
+    "company": "Proger",
+    "role": "Project Coordinator",
+    "channel": "Indeed",
+    "status": "No Response",
+    "location": "Riyadh governorate"
+  },
+  {
+    "date": "2026-11-18",
+    "company": "SThree",
+    "role": "Product Manager",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
+    "location": "Riyadh, Saudi Arabia"
+  },
+  {
+    "date": "2026-11-18",
+    "company": "Jobgether",
+    "role": "Product Manager – AI-First EdTech (PO / Technical BA welcome)",
+    "channel": "Company Site/ATS (Jobgether)",
+    "status": "No Response",
+    "location": "Saudi Arabia"
+  },
+  {
+    "date": "2026-11-19",
+    "company": "A2ML Recruiting",
+    "role": "Senior Product Manager (Enterprise Business Systems)",
+    "channel": "LinkedIn Easy Apply",
+    "status": "Rejected",
+    "location": "Riyadh, Saudi Arabia"
   }
 ];
 
@@ -8297,7 +8337,13 @@ export const recruiterOutreach: RecruiterOutreach[] = [
   {
     "date": "2026-11-14",
     "company": "Alina Karp - Shokran",
-    "context": "Head of Product role (seen via her LinkedIn post) - Thariq emailed a.karp@shokran.io directly on 2026-11-14 with his CV and interest; no reply yet",
+    "context": "Head of Product role (seen via her LinkedIn post) - Thariq emailed a.karp@shokran.io directly on 2026-11-14 with his CV and interest; Alina replied 2026-11-18 (many applications received, reviewing each CV carefully); no decision yet",
+    "channel": "Email"
+  },
+  {
+    "date": "2026-11-20",
+    "company": "Raffik - AIQU Solutions (A2ML Recruiting role)",
+    "context": "Senior Product Manager (Enterprise Business Systems), Riyadh - Raffik reached out; Thariq replied 2026-11-20 with his CV, immediate availability and transferable Iqama. LinkedIn application to A2ML Recruiting for the same role was rejected 2026-11-22",
     "channel": "Email"
   }
 ];
