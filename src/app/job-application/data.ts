@@ -4605,7 +4605,7 @@ export const applications: Application[] = [
     "role": "Product cum Portfolio Marketer",
     "channel": "Company Site/ATS (Workday)",
     "location": "",
-    "status": "No Response"
+    "status": "Rejected"
   },
   {
     "date": "2026-08-07",
@@ -8101,6 +8101,94 @@ export const applications: Application[] = [
     "role": "Senior Product Manager (Enterprise Business Systems)",
     "channel": "LinkedIn Easy Apply",
     "status": "Rejected",
+    "location": "Riyadh, Saudi Arabia"
+  },
+  {
+    "date": "2026-12-03",
+    "company": "Gathern",
+    "role": "Senior Product Manager",
+    "channel": "Company Site/ATS (Workable)",
+    "status": "No Response",
+    "location": "Riyadh"
+  },
+  {
+    "date": "2026-12-08",
+    "company": "Experts Vision Consulting | EVC",
+    "role": "Senior Product Manager – AI & Data",
+    "channel": "LinkedIn Easy Apply",
+    "status": "Rejected",
+    "location": ""
+  },
+  {
+    "date": "2026-12-15",
+    "company": "Auxo Talent",
+    "role": "Product Lead - SME Cards",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
+    "location": "Riyadh, Saudi Arabia"
+  },
+  {
+    "date": "2026-12-15",
+    "company": "VentureOne",
+    "role": "Product Marketing Manager",
+    "channel": "LinkedIn Easy Apply",
+    "status": "Rejected",
+    "location": "Abu Dhabi"
+  },
+  {
+    "date": "2026-12-15",
+    "company": "Takamol Solutions",
+    "role": "Product Development Manager",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
+    "location": "Riyadh, Saudi Arabia"
+  },
+  {
+    "date": "2026-12-15",
+    "company": "Jex Recruitment",
+    "role": "Lead Product Manager",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
+    "location": "Abu Dhabi Emirate, United Arab Emirates"
+  },
+  {
+    "date": "2026-12-15",
+    "company": "FundMe | فندمي",
+    "role": "SME Lending Product Manager",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
+    "location": "Riyadh, Saudi Arabia"
+  },
+  {
+    "date": "2026-12-15",
+    "company": "NeoStats",
+    "role": "SME Cards Product Lead",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
+    "location": "Riyadh, Saudi Arabia"
+  },
+  {
+    "date": "2026-12-15",
+    "company": "AD Robotics",
+    "role": "(role n/a)",
+    "channel": "Company Site/ATS (Greenhouse)",
+    "status": "No Response",
+    "location": ""
+  },
+  {
+    "date": "2026-12-18",
+    "company": "Systems Arabia",
+    "role": "Digital Portfolio Lead",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
+    "location": "Riyadh, Saudi Arabia"
+  },
+  {
+    "date": "2026-12-19",
+    "company": "ALIPH - International alliance for the protection of heritage",
+    "role": "Project Manager – Riyadh Office",
+    "channel": "LinkedIn Easy Apply",
+    "status": "No Response",
     "location": "Riyadh, Saudi Arabia"
   }
 ];
