@@ -17,10 +17,10 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Thariq Hamad | Senior Product Manager',
+    default: 'Thariq Hamad | Head of Product & Senior Product Manager',
     template: '%s | Thariq Hamad',
   },
-  description: 'Senior Product Manager with 8+ years driving revenue, monetization, and growth for SaaS & AI platforms. Based in Saudi Arabia. Expert in zero-to-one product development for GCC startups and enterprises.',
+  description: 'Senior Product Manager (Head of Product scope) with 9+ years driving revenue, monetization, and growth for SaaS & AI platforms. Based in Saudi Arabia, open to GCC roles. Expert in zero-to-one product development for GCC startups and enterprises.',
   keywords: ['Product Manager', 'Senior PM', 'SaaS', 'AI Products', 'GCC', 'Saudi Arabia', 'Product Strategy', 'Revenue Growth', 'Startup', 'Enterprise'],
   authors: [{ name: 'Thariq Hamad' }],
   creator: 'Thariq Hamad',
@@ -33,21 +33,21 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://thariqhamad.com',
     siteName: 'Thariq Hamad - Product Manager Portfolio',
-    title: 'Thariq Hamad | Senior Product Manager',
-    description: 'Senior Product Manager with 8+ years driving revenue, monetization, and growth for SaaS & AI platforms. Based in Saudi Arabia.',
+    title: 'Thariq Hamad | Head of Product & Senior Product Manager',
+    description: 'Senior Product Manager (Head of Product scope) with 9+ years driving revenue, monetization, and growth for SaaS & AI platforms. Based in Saudi Arabia.',
     images: [
       {
         url: '/images/og/site.jpg',
         width: 1200,
         height: 630,
-        alt: 'Thariq Hamad - Senior Product Manager',
+        alt: 'Thariq Hamad - Head of Product & Senior Product Manager',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Thariq Hamad | Senior Product Manager',
-    description: 'Senior Product Manager with 8+ years driving revenue, monetization, and growth for SaaS & AI platforms.',
+    title: 'Thariq Hamad | Head of Product & Senior Product Manager',
+    description: 'Senior Product Manager (Head of Product scope) with 9+ years driving revenue, monetization, and growth for SaaS & AI platforms.',
     images: ['/images/og/site.jpg'],
   },
   robots: {
