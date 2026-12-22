@@ -28,8 +28,8 @@ export default function IntroPage() {
                         />
                     </div>
                     <h1 className={styles.name}>Thariq Hamad</h1>
-                    <p className={styles.title}>Senior Product Manager · KSA &amp; GCC</p>
-                    <p className={styles.availability}>Open to Senior PM / Head of Product roles</p>
+                    <p className={styles.title}>Senior Product Manager · Head of Product Scope</p>
+                    <p className={styles.availability}>Open to Senior PM / Head of Product roles in the GCC</p>
                 </header>
 
                 <p className={styles.strip}>

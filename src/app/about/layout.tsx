@@ -9,8 +9,8 @@ export const metadata: Metadata = {
         canonical: '/about/',
     },
     openGraph: {
-        title: 'About Thariq Hamad | Senior Product Manager',
-        description: 'Senior PM. Football Performance Analyst. Rotaract Club President. 8+ years building products across SaaS, AI & the GCC.',
+        title: 'About Thariq Hamad | Head of Product & Senior Product Manager',
+        description: 'Senior PM. Football Performance Analyst. Rotaract Club President. 9+ years building products across SaaS, AI & the GCC.',
         url: 'https://thariqhamad.com/about/',
         images: [
             {
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'About Thariq Hamad | Senior Product Manager',
-        description: 'Senior PM. Football Performance Analyst. Rotaract Club President. 8+ years building products across SaaS, AI & the GCC.',
+        title: 'About Thariq Hamad | Head of Product & Senior Product Manager',
+        description: 'Senior PM. Football Performance Analyst. Rotaract Club President. 9+ years building products across SaaS, AI & the GCC.',
         images: ['/images/og/site.jpg'],
     },
 };

@@ -3,14 +3,14 @@ import { BreadcrumbSchema } from '@/components/seo/JsonLd';
 
 export const metadata: Metadata = {
     title: 'Career',
-    description: 'Professional career history of Thariq Hamad: Product Manager at Fortude, Sling Mobility, MillenniumIT, and founder of FieldR and Chonk Cookies. 8+ years driving revenue growth across SaaS, mobility, and AI.',
+    description: 'Professional career history of Thariq Hamad: Product Manager at Fortude, Sling Mobility, MillenniumIT, and founder of FieldR and Chonk Cookies. 9+ years driving revenue growth across SaaS, mobility, and AI.',
     keywords: ['Thariq Hamad Career', 'Product Manager Fortude', 'Sling Mobility', 'MillenniumIT', 'FieldR Founder', 'Chonk Cookies', 'Product Management Career', 'SaaS PM', 'GCC Product Manager'],
     alternates: {
         canonical: '/career/',
     },
     openGraph: {
         title: 'Career | Thariq Hamad',
-        description: '8+ years of product management experience across SaaS, mobility, AI, and fintech: from co-founding startups to managing enterprise revenue pipelines.',
+        description: '9+ years of product management experience across SaaS, mobility, AI, and fintech: from co-founding startups to managing enterprise revenue pipelines.',
         url: 'https://thariqhamad.com/career/',
         images: [
             {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Career | Thariq Hamad',
-        description: '8+ years of product management experience across SaaS, mobility, AI, and fintech.',
+        description: '9+ years of product management experience across SaaS, mobility, AI, and fintech.',
         images: ['/images/og/site.jpg'],
     },
 };

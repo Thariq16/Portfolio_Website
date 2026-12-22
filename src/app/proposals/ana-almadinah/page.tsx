@@ -187,7 +187,7 @@ export default function AnaAlmadinahProposalPage() {
                                 <div className={styles.heroMetaItem}>
                                     <Briefcase size={16} />
                                     <div>
-                                        <strong>8+ years</strong>
+                                        <strong>9+ years</strong>
                                         <span>Zero-to-one product &amp; growth</span>
                                     </div>
                                 </div>

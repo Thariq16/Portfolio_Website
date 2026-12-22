@@ -17,8 +17,8 @@ export default function Home() {
     <main>
       <PersonSchema
         name="Thariq Hamad"
-        jobTitle="Senior Product Manager"
-        description="Senior Product Manager with 8+ years driving revenue, monetization, and growth for SaaS & AI platforms. Expert in zero-to-one product development."
+        jobTitle="Senior Product Manager (Head of Product Scope)"
+        description="Senior Product Manager (Head of Product scope) with 9+ years driving revenue, monetization, and growth for SaaS & AI platforms. Expert in zero-to-one product development."
         url="https://thariqhamad.com"
         image="https://thariqhamad.com/images/headshot-navy.jpg"
         sameAs={[
@@ -31,7 +31,7 @@ export default function Home() {
       <WebsiteSchema
         name="Thariq Hamad - Product Manager Portfolio"
         url="https://thariqhamad.com"
-        description="Portfolio of Thariq Hamad, Senior Product Manager specializing in SaaS, AI products, and revenue growth."
+        description="Portfolio of Thariq Hamad, Head of Product & Senior Product Manager specializing in SaaS, AI products, and revenue growth."
       />
       <Hero />
       <TrustBar />
