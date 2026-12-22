@@ -40,16 +40,16 @@ html,body{width:1200px;height:630px;background:#f6f2e8;font-family:'JetBrains Mo
 .val{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1;color:#1e5a43;white-space:nowrap}
 .lab{font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6d6250;margin-top:10px}
 .foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(80,66,40,.25);padding-top:20px}
-.who{display:flex;align-items:center;gap:14px;font-size:15px;font-weight:600;color:#1d1a13}
+.who{white-space:nowrap;display:flex;align-items:center;gap:14px;font-size:15px;font-weight:600;color:#1d1a13}
 .who span{color:#6d6250;font-weight:500}
-.url{font-size:14px;font-weight:500;color:#6d6250;letter-spacing:.04em}
+.url{white-space:nowrap;font-size:14px;font-weight:500;color:#6d6250;letter-spacing:.04em}
 .plate{position:absolute;right:76px;top:76px;width:330px;height:420px;border:1px solid rgba(80,66,40,.3);border-radius:8px;padding:8px;background:#f1ecdf}
 .plate img{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:4px;display:block}
 `;
 
 const FONTS = `<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">`;
 
-const foot = (url, role = 'Senior Product Manager') =>
+const foot = (url, role = 'Head of Product & Senior PM') =>
     `<div class="foot"><div class="who">${monogramSvg}<div>Thariq Hamad <span>&middot; ${esc(role)}</span></div></div><div class="url">${esc(url)}</div></div>`;
 
 const shell = (body) => `<!DOCTYPE html><html><head><meta charset="utf-8">${FONTS}<style>${CSS}</style></head><body><div class="dots"></div><div class="frame"></div>${body}</body></html>`;
@@ -90,7 +90,7 @@ function siteCard() {
     const photo = pathToFileURL(path.join(repo, 'public/images/headshot-navy.jpg')).href;
     return shell(`<div class="plate"><img src="${photo}" alt=""></div>
 <div class="content"><div style="max-width:640px">
-<div class="eyebrow">Senior Product Manager &middot; KSA &amp; GCC</div>
+<div class="eyebrow">Head of Product &amp; Senior Product Manager &middot; GCC</div>
 <div class="headline" style="font-size:84px;line-height:1.05;margin-top:22px">Thariq Hamad</div>
 <div style="font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1.25;color:#6d6250;margin-top:22px">Zero-to-one products, measured in revenue.</div></div>
 <div class="stats" style="gap:44px"><div class="stat"><div class="val" style="font-size:50px">SAR 7.5M+</div><div class="lab">Pipeline built</div></div><div class="stat"><div class="val" style="font-size:50px">1 &rarr; 34</div><div class="lab">Team scaled</div></div></div>
