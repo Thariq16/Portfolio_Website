@@ -31,7 +31,7 @@ export default function Faq({ items }: { items: FaqItem[] }) {
                                 className={`${styles.faqChevron} ${isOpen ? styles.faqChevronOpen : ''}`}
                             />
                         </button>
-                        {isOpen && <p className={styles.faqA}>{item.a}</p>}
+                        <p className={styles.faqA} hidden={!isOpen}>{item.a}</p>
                     </div>
                 );
             })}

@@ -90,8 +90,8 @@ export function ArticleSchema({
             '@type': 'Person',
             name: author,
         },
-        datePublished: datePublished || new Date().toISOString(),
-        dateModified: dateModified || new Date().toISOString(),
+        ...(datePublished ? { datePublished } : {}),
+        ...(dateModified || datePublished ? { dateModified: dateModified || datePublished } : {}),
         image,
         publisher: publisher
             ? {
@@ -159,6 +159,80 @@ export function WebsiteSchema({ name, url, description }: WebsiteSchemaProps) {
         name,
         url,
         description,
+    };
+
+    return (
+        <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+            suppressHydrationWarning
+        />
+    );
+}
+
+interface BlogPostingSchemaProps {
+    title: string;
+    description: string;
+    url: string;
+    image: string;
+    datePublished: string;
+    dateModified?: string;
+    author: string;
+}
+
+export function BlogPostingSchema({
+    title,
+    description,
+    url,
+    image,
+    datePublished,
+    dateModified,
+    author,
+}: BlogPostingSchemaProps) {
+    const schema = {
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        headline: title,
+        description,
+        url,
+        mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+        image: [image],
+        datePublished,
+        dateModified: dateModified || datePublished,
+        author: {
+            '@type': 'Person',
+            name: author,
+            url: 'https://thariqhamad.com/about/',
+        },
+        publisher: {
+            '@type': 'Person',
+            name: author,
+            url: 'https://thariqhamad.com/',
+        },
+    };
+
+    return (
+        <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+            suppressHydrationWarning
+        />
+    );
+}
+
+interface FaqSchemaProps {
+    items: { q: string; a: string }[];
+}
+
+export function FaqSchema({ items }: FaqSchemaProps) {
+    const schema = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: items.map((item) => ({
+            '@type': 'Question',
+            name: item.q,
+            acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
     };
 
     return (

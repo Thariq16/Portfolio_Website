@@ -6,12 +6,13 @@ import { BLOG_POSTS } from '../posts';
 import Faq from './Faq';
 import EngagementBar from '@/components/engagement/EngagementBar';
 import WritingCTA from '@/components/sections/WritingCTA';
+import { BlogPostingSchema, BreadcrumbSchema, FaqSchema } from '@/components/seo/JsonLd';
 import styles from './page.module.css';
 
 const post = BLOG_POSTS.find((p) => p.slug === 'sabbaq-2026-madinah-sports-hackathon')!;
 
 export const metadata: Metadata = {
-    title: `${post.title} – Thariq Hamad`,
+    title: post.title,
     description: post.excerpt,
     alternates: { canonical: `/blog/${post.slug}/` },
     openGraph: {
@@ -82,9 +83,52 @@ const FAQS = [
     },
 ];
 
+const FAQ_TEXT = [
+    {
+        q: 'What is SABBAQ?',
+        a: 'SABBAQ 2026 was a 72-hour sports innovation hackathon in Madinah focused on technology-driven ideas and solutions for the sports sector.',
+    },
+    {
+        q: 'Where was SABBAQ 2026 held?',
+        a: 'SABBAQ 2026 was held at Al-Ansar in Madinah, Saudi Arabia, from August 18 to 20, 2026.',
+    },
+    {
+        q: 'Who organized SABBAQ 2026?',
+        a: 'SABBAQ 2026 was organized by Business Hub Madinah and Al-Ansar Sports Club.',
+    },
+    {
+        q: 'What was SABBAQ 2026 about?',
+        a: 'The event brought together people exploring different challenges within sports, including technology, data, performance, safety, player development and sports innovation.',
+    },
+    {
+        q: 'Why is sports technology important for Saudi Arabia?',
+        a: "Sports technology can help connect areas such as performance analysis, talent development, player recruitment, safety and data-driven decision-making. As Saudi Arabia's sports ecosystem continues to develop, technology can become an important part of the infrastructure supporting that growth.",
+    },
+    {
+        q: 'What could be next for sports technology in Madinah?',
+        a: 'One opportunity is connecting different technologies, datasets and stakeholders across the sports ecosystem. Events such as SABBAQ provide a glimpse of the people and ideas that could contribute to that ecosystem.',
+    },
+];
+
 export default function SabbaqArticlePage() {
     return (
         <main className={styles.main}>
+            <BlogPostingSchema
+                title={post.title}
+                description={post.excerpt}
+                url={`https://thariqhamad.com/blog/${post.slug}/`}
+                image="https://thariqhamad.com/images/sabbaq-stats-og.jpg"
+                datePublished={post.date}
+                author="Thariq Hamad"
+            />
+            <FaqSchema items={FAQ_TEXT} />
+            <BreadcrumbSchema
+                items={[
+                    { name: 'Home', url: 'https://thariqhamad.com' },
+                    { name: 'Writing', url: 'https://thariqhamad.com/blog/' },
+                    { name: post.title, url: `https://thariqhamad.com/blog/${post.slug}/` },
+                ]}
+            />
             <article className="container">
                 <div className={styles.article}>
                     <Link href="/blog" className={styles.backLink}>

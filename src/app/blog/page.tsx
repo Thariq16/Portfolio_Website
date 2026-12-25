@@ -5,9 +5,29 @@ import { BLOG_POSTS } from './posts';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
-    title: 'Writing – Thariq Hamad',
+    title: 'Writing',
     description: 'Notes on product management, sports tech, and building in the GCC – from Thariq Hamad.',
     alternates: { canonical: '/blog/' },
+    openGraph: {
+        type: 'website',
+        title: 'Writing – Thariq Hamad',
+        description: 'Notes on product management, sports tech, and building in the GCC – from Thariq Hamad.',
+        url: '/blog/',
+        images: [
+            {
+                url: '/images/og/blog-index.png',
+                width: 1200,
+                height: 630,
+                alt: 'Writing by Thariq Hamad: notes on product, sports tech and building in the GCC',
+            },
+        ],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Writing – Thariq Hamad',
+        description: 'Notes on product management, sports tech, and building in the GCC – from Thariq Hamad.',
+        images: ['/images/og/blog-index.png'],
+    },
 };
 
 export default function BlogIndexPage() {

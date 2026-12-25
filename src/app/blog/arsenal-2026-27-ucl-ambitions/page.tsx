@@ -5,12 +5,13 @@ import { BLOG_POSTS } from '../posts';
 import Faq from './Faq';
 import EngagementBar from '@/components/engagement/EngagementBar';
 import WritingCTA from '@/components/sections/WritingCTA';
+import { BlogPostingSchema, BreadcrumbSchema, FaqSchema } from '@/components/seo/JsonLd';
 import styles from './page.module.css';
 
 const post = BLOG_POSTS.find((p) => p.slug === 'arsenal-2026-27-ucl-ambitions')!;
 
 export const metadata: Metadata = {
-    title: `${post.title} – Thariq Hamad`,
+    title: post.title,
     description: post.excerpt,
     alternates: { canonical: `/blog/${post.slug}/` },
     openGraph: {
@@ -57,6 +58,22 @@ const FAQS = [
 export default function ArsenalUclArticlePage() {
     return (
         <main className={styles.main}>
+            <BlogPostingSchema
+                title={post.title}
+                description={post.excerpt}
+                url={`https://thariqhamad.com/blog/${post.slug}/`}
+                image="https://thariqhamad.com/images/arsenal-channel-map-og.png"
+                datePublished={post.date}
+                author="Thariq Hamad"
+            />
+            <FaqSchema items={FAQS} />
+            <BreadcrumbSchema
+                items={[
+                    { name: 'Home', url: 'https://thariqhamad.com' },
+                    { name: 'Writing', url: 'https://thariqhamad.com/blog/' },
+                    { name: post.title, url: `https://thariqhamad.com/blog/${post.slug}/` },
+                ]}
+            />
             <article className="container">
                 <div className={styles.article}>
                     <Link href="/blog" className={styles.backLink}>
